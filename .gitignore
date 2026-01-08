@@ -1,0 +1,12 @@
+# Java
+*.class
+
+#VS Code
+.vscode/
+.idea/
+.settings/
+bin/
+out/
+
+# SO
+.DS_Store
